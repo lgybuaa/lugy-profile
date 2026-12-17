@@ -6,7 +6,7 @@
 <meta property="og:type" content="website"><meta property="og:title" content="Home | Guangyue Lu"><meta property="og:description" content="路光越的个人网站，写一点关于自己和实习的近况。"><meta property="og:url" content="https://lugy.me/">
 <meta name="twitter:card" content="summary"><meta name="color-scheme" content="light dark">
 <link rel="icon" href="/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v=13"><script defer src="/site.js?v=7"></script>
-<link rel="stylesheet" href="/runner.css"><script defer src="/runner.js"></script>
+<link rel="stylesheet" href="/runner.css?v=2"><script defer src="/runner.js?v=2"></script>
 </head><body id="top" data-page="home">
 <a class="skip" href="#main">跳到主要内容</a><div class="reading-progress" aria-hidden="true"></div>
 <!-- Sidebar layout adapted from Strata by HTML5 UP (html5up.net), CC BY 3.0. -->
@@ -110,16 +110,22 @@
     </dialog>
   </section>
   <section id="runner" class="shell recent-context" aria-labelledby="runner-title">
-    <div class="run-head">
-      <h2 id="runner-title" lang="en">Fox Run</h2>
-      <span>得分 <b id="points">0</b>　最佳 <b id="record">0</b></span>
+    <h2 id="runner-title" lang="en">Fox Run</h2>
+    <div class="run-stage">
+      <canvas tabindex="0" aria-label="小狐狸跑酷，点击或空格起跳，长按大跳，再按二段跳，下滑或方向键下快速落地，Esc 暂停"></canvas>
+      <div class="run-tools">
+        <button type="button" id="trophies" aria-label="查看成就">☆</button>
+        <button type="button" id="sound" aria-label="音效" aria-pressed="false">♪</button>
+        <button type="button" id="pause" aria-label="暂停" disabled>Ⅱ</button>
+      </div>
+      <button type="button" id="play">开始游戏</button>
+      <div class="run-awards" hidden>
+        <button type="button" aria-label="关闭成就">×</button>
+        <strong>成就</strong>
+        <ul></ul>
+      </div>
+      <span class="sr-only" role="status"></span>
     </div>
-    <canvas height="240" width="900" tabindex="0" aria-label="小狐狸跑酷，点击或按空格开始" aria-describedby="run-help">请使用支持 Canvas 的浏览器。</canvas>
-    <div class="run-controls">
-      <p id="run-help">点击画面或按空格跳跃，收集星星，踩扁小怪，跳过管道和地刺。</p>
-      <button type="button" id="run-toggle">开始游戏</button>
-    </div>
-    <span role="status" class="run-status"></span>
   </section>
   <p class="shell template-credit" lang="en">Adapted from <a href="https://html5up.net/strata">Strata by HTML5 UP</a> under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
 </main>

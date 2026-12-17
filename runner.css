@@ -1,16 +1,22 @@
-#runner { margin-top: 2.5rem; border-top: 1px solid var(--line); }
-.run-head, .run-controls { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
-.run-head { margin-bottom:1.2rem; }
-#runner h2, #runner p { margin:0; }
-.run-head span, .run-controls { color:var(--muted); font-size:.92rem; }
-.run-head b { color:var(--ink); font-variant-numeric:tabular-nums; }
-#runner canvas { display:block; width:100%; height:clamp(185px,24vw,300px); border-radius:.35rem; cursor:pointer; touch-action:manipulation; }
-#runner canvas:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
-.run-controls { margin-top:1rem; }
-#run-toggle { flex:none; color:var(--accent); min-width:7rem; }
-.run-status { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+#runner { margin-top:2.5rem; border-top:1px solid var(--line); }
+.run-stage { position:relative; isolation:isolate; overflow:hidden; border-radius:.4rem; background:#183c43; }
+.run-stage canvas { display:block; width:100%; height:clamp(214px,30vw,365px); cursor:pointer; touch-action:none; }
+.run-stage button { min-height:0; color:white; background:#15353bec; border:1px solid #ffffff50; border-radius:.36rem; padding:0; line-height:1; }
+.run-stage button:hover, .run-stage button[aria-pressed=true] { background:#176c62; }
+.run-stage :focus-visible { outline:2px solid #ffde87; outline-offset:-3px; }
+.run-tools { position:absolute; top:10px; right:10px; display:flex; gap:4px; }
+.run-tools button, .run-awards button { width:34px; height:34px; font-size:19px; }
+.run-tools button:disabled { cursor:default; }
+#play { position:absolute; left:50%; top:57%; transform:translate(-50%,-50%); font-size:15px; padding:.85em 1.55em; box-shadow:0 3px 0 #102f3655; }
+#runner [hidden] { display:none; }
+.run-awards { position:absolute; inset:0; overflow:auto; background:#102b32f5; color:#fff; padding:12px 5%; font-size:14px; }
+.run-awards button { float:right; }
+.run-awards ul { margin:.5rem auto; padding:0; list-style:none; max-width:30rem; }
+.run-awards li { display:flex; justify-content:space-between; gap:10px; color:#c0cecf; padding:4px 0; border-top:1px solid #ffffff20; }
+.run-awards li.earned { color:#ffdc81; }
 @media(max-width:550px) {
-  .run-controls { gap:.65rem; font-size:.82rem; }
-  #run-toggle { min-width:5rem; padding:.5rem; }
-  .run-head span { font-size:.82rem; }
+  .run-tools { top:6px; right:6px; gap:2px; }
+  .run-tools button { width:31px; height:31px; }
+  #play { font-size:13px; }
+  .run-awards { font-size:12px; }
 }
