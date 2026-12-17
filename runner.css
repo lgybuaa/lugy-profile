@@ -1,0 +1,16 @@
+#runner { margin-top: 2.5rem; border-top: 1px solid var(--line); }
+.run-head, .run-controls { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+.run-head { margin-bottom:1.2rem; }
+#runner h2, #runner p { margin:0; }
+.run-head span, .run-controls { color:var(--muted); font-size:.92rem; }
+.run-head b { color:var(--ink); font-variant-numeric:tabular-nums; }
+#runner canvas { display:block; width:100%; height:clamp(185px,24vw,300px); border-radius:.35rem; cursor:pointer; touch-action:manipulation; }
+#runner canvas:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+.run-controls { margin-top:1rem; }
+#run-toggle { flex:none; color:var(--accent); min-width:7rem; }
+.run-status { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+@media(max-width:550px) {
+  .run-controls { gap:.65rem; font-size:.82rem; }
+  #run-toggle { min-width:5rem; padding:.5rem; }
+  .run-head span { font-size:.82rem; }
+}
